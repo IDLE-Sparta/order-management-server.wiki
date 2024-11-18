@@ -116,4 +116,4 @@ https://www.notion.so/teamsparta/API-3bc9469612954c23a09eaad935f7a4ab
     ```
     docker-compose up -d --build
     ```
-    - Dockerfile이 빌드되고 SpringBoot Web Application과 PostgreSQL의 docker container가 생성되고 실행됩니다.
+    - Dockerfile이 빌드되고 SpringBoot Web Application과 PostgreSQL, pgAdmin 3개의 docker container가 생성되고 실행됩니다.
