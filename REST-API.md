@@ -121,3 +121,93 @@ user signin successfully
     "statusCode": 400
 }
 ```
+### **Request Header**
+
+| **파라미터** | **타입** | **필수여부** | **설명** |
+| --- | --- | --- | --- |
+| Content-Type | String | 필수 | application/json |
+
+### **Request Elements**
+
+| **파라미터** | **타입** | **필수여부** | **설명** |
+| --- | --- | --- | --- |
+| userId | String | 필수 | 아이디 |
+| password | String | 필수 | 비밀번호 |
+| role | String | 필수 | 권한
+`CUSTOMER: 고객` 
+`OWNER: 점주` |
+
+```json
+  	# ID, PASSWORD 제약 조건
+  	@Pattern(
+            regexp = "^[a-z0-9]{4,10}$",
+            message = "아이디는 4자 이상 10자 이하의 알파벳 소문자와 숫자로 구성되어야 합니다."
+    )
+    private String userStringId;
+
+    @Pattern(
+            regexp = "^(?=.*[a-zA-Z])(?=.*[0-9])(?=.*[!@#$%^&*()_+~`|}{\\[\\]:;?><,./-]).{8,15}$",
+            message = "비밀번호는 8자 이상 15자 이하의 알파벳, 숫자, 특수문자를 포함해야 합니다."
+    )
+    private String password;
+  
+```
+
+### **요청 예시**
+
+```json
+POST /api/v1/users/signup
+
+{
+  "userId": "anc12",
+  "password": "abc1234!",
+  "role": "user"
+}
+```
+
+### **Response Elements**
+
+| **필드** | **설명** |
+| --- | --- |
+| userStringId | 유저 식별값 |
+
+### **응답 예시**
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+		"userStringId": "123e4567-e89b-12d3-a456-426614174000"
+}
+```
+
+### 오류 응답 예시
+
+```json
+{
+    "message": "동일한 Id를 가진 유저가 이미 존재합니다.",
+    "statusCode": 400
+}
+```
+
+```json
+{
+    "message": "관리자 계정은 등록할 수 없습니다.",
+    "statusCode": 400
+}
+```
+
+```json
+{
+    "message": "아이디는 4자 이상 10자 이하의 알파벳 소문자와 숫자로 구성되어야 합니다.",
+    "statusCode": 400
+}
+```
+
+```json
+{
+    "message": "비밀번호는 8자 이상 15자 이하의 알파벳, 숫자, 특수문자를 포함해야 합니다.",
+    "statusCode": 400
+}
+```
