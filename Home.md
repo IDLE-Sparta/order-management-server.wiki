@@ -39,7 +39,9 @@ Welcome to the order-management-server wiki!
        └── vo/ # Value Object, 불변 데이터 객체 
 
 ```
-## Entitiy-Relationship-Diagram
+## Application Architecture
+![image](https://github.com/user-attachments/assets/b336f839-7067-41fa-b723-26d070c161fe)
+![image](https://github.com/user-attachments/assets/974c95a6-a668-4631-9a08-b3161fc4e009)
 
 ## 시작하기
 ### 필수 요구사항
