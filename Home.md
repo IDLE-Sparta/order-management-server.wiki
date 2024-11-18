@@ -24,7 +24,7 @@ https://www.notion.so/teamsparta/API-3bc9469612954c23a09eaad935f7a4ab
 │   │   ├── controller/ # REST API 컨트롤러와 요청 핸들링 클래스
 │   │   ├── dto/ # 데이터 전송 객체(Data Transfer Object)를 모아두는 계층
 │   │   ├── exception/ # 예외 처리와 관련된 클래스
-│   │   └── pagination/ # ???
+│   │   └── pagination/ # 페이징 처리와 관련된 클래스
 │   │
 │   └── util/ # 공통 유틸리티 클래스
 │
