@@ -1,6 +1,7 @@
 Welcome to the order-management-server wiki!
 
 ## API Document
+https://www.notion.so/teamsparta/API-3bc9469612954c23a09eaad935f7a4ab
 
 ## 프로젝트 패키지 구조
 ```
