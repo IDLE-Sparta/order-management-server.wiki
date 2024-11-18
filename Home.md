@@ -100,11 +100,13 @@ https://www.notion.so/teamsparta/API-3bc9469612954c23a09eaad935f7a4ab
     ```
 
     ```
-    DB_NAME=    # DB 명 
-    DB_USER=    # 사용자 명 
-    DB_PW=      # 비밀번호
-    JWT_KEY=    # JWT Key
-    AI_KEY=     # AI Key
+    DB_NAME=         # DB 명 
+    DB_USER=         # 사용자 명 
+    DB_PW=           # 비밀번호
+    JWT_KEY=         # JWT Key
+    AI_KEY=          # AI Key
+    PG_ADMIN_EMAIL=  #이메일
+    PG_ADMIN_PW=     #비밀번호
     ```
 - template은 위와 같습니다. 
 
