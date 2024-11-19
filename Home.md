@@ -41,6 +41,7 @@ https://www.notion.so/teamsparta/API-3bc9469612954c23a09eaad935f7a4ab
 
 ```
 ## Application Architecture
+* Admin 기능은 MVC 아키텍처를 적용하여 구현했습니다.
 ![image](https://github.com/user-attachments/assets/b336f839-7067-41fa-b723-26d070c161fe)
 ![image](https://github.com/user-attachments/assets/974c95a6-a668-4631-9a08-b3161fc4e009)
 
